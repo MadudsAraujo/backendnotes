@@ -1,0 +1,10 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Exemplo de livro",
+      "author": "Autor Ex"
+    }
+  ],
+  "nextId": 2
+}
